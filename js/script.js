@@ -97,13 +97,13 @@ const heroSoundToggle=document.getElementById('heroSoundToggle');
 const heroSoundIcon=document.getElementById('heroSoundIcon');
 let heroManuallyUnmuted=false;
 function setHeroSoundIcon(isMuted){if(isMuted){heroSoundIcon.innerHTML='<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/>';if(heroSoundToggle)heroSoundToggle.classList.add('muted')}else{heroSoundIcon.innerHTML='<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>';if(heroSoundToggle)heroSoundToggle.classList.remove('muted')}}
-if(heroVideo){heroVideo.muted=true;heroVideo.loop=true;const p=heroVideo.play();if(p!==undefined)p.catch(function(){});const heroObserver=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(entry.isIntersecting){const p=heroVideo.play();if(p!==undefined){p.then(function(){if(userInteracted&&!heroManuallyUnmuted){heroVideo.muted=false;setHeroSoundIcon(false)}}).catch(function(){})}}else{heroVideo.muted=true;setHeroSoundIcon(true)}})}, {threshold:.4});heroObserver.observe(heroVideo.parentElement);if(heroSoundToggle){heroSoundToggle.addEventListener('click',function(){if(!heroVideo)return;heroVideo.muted=!heroVideo.muted;setHeroSoundIcon(heroVideo.muted);if(!heroVideo.muted){userInteracted=true;heroManuallyUnmuted=true}else{heroManuallyUnmuted=false}})}}
+if(heroVideo){heroVideo.muted=true;heroVideo.loop=true;const p=heroVideo.play();if(p!==undefined)p.catch(function(){});const heroObserver=new IntersectionObserver(function(entries){entries.forEach(function(entry){heroVideo._inView=entry.isIntersecting;if(entry.isIntersecting){const p=heroVideo.play();if(p!==undefined){p.then(function(){if(userInteracted&&!heroManuallyUnmuted){heroVideo.muted=false;setHeroSoundIcon(false)}}).catch(function(){})}}else{heroVideo.pause();heroVideo.muted=true;setHeroSoundIcon(true)}})}, {threshold:.4});heroObserver.observe(heroVideo.parentElement);if(heroSoundToggle){heroSoundToggle.addEventListener('click',function(){if(!heroVideo)return;heroVideo.muted=!heroVideo.muted;setHeroSoundIcon(heroVideo.muted);if(!heroVideo.muted){userInteracted=true;heroManuallyUnmuted=true}else{heroManuallyUnmuted=false}})}}
 const cinematicVideo=document.getElementById('cinematicVideo');
 const cinematicSoundToggle=document.getElementById('cinematicSoundToggle');
 const cinematicSoundIcon=document.getElementById('cinematicSoundIcon');
 let cinematicManuallyUnmuted=false;
 function setCinematicSoundIcon(isMuted){if(isMuted){cinematicSoundIcon.innerHTML='<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/>';if(cinematicSoundToggle)cinematicSoundToggle.classList.add('muted')}else{cinematicSoundIcon.innerHTML='<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>';if(cinematicSoundToggle)cinematicSoundToggle.classList.remove('muted')}}
-if(cinematicVideo){cinematicVideo.muted=true;cinematicVideo.loop=true;const p=cinematicVideo.play();if(p!==undefined)p.catch(function(){});const observer=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(entry.isIntersecting){const p=cinematicVideo.play();if(p!==undefined){p.then(function(){if(userInteracted&&!cinematicManuallyUnmuted){cinematicVideo.muted=false;setCinematicSoundIcon(false)}}).catch(function(){})}}else{cinematicVideo.muted=true;setCinematicSoundIcon(true)}})}, {threshold:.4});observer.observe(cinematicVideo.parentElement);if(cinematicSoundToggle){cinematicSoundToggle.addEventListener('click',function(){if(!cinematicVideo)return;cinematicVideo.muted=!cinematicVideo.muted;setCinematicSoundIcon(cinematicVideo.muted);if(!cinematicVideo.muted){userInteracted=true;cinematicManuallyUnmuted=true}else{cinematicManuallyUnmuted=false}})}}
+if(cinematicVideo){cinematicVideo.muted=true;cinematicVideo.loop=true;const p=cinematicVideo.play();if(p!==undefined)p.catch(function(){});const observer=new IntersectionObserver(function(entries){entries.forEach(function(entry){cinematicVideo._inView=entry.isIntersecting;if(entry.isIntersecting){const p=cinematicVideo.play();if(p!==undefined){p.then(function(){if(userInteracted&&!cinematicManuallyUnmuted){cinematicVideo.muted=false;setCinematicSoundIcon(false)}}).catch(function(){})}}else{cinematicVideo.pause();cinematicVideo.muted=true;setCinematicSoundIcon(true)}})}, {threshold:.4});observer.observe(cinematicVideo.parentElement);if(cinematicSoundToggle){cinematicSoundToggle.addEventListener('click',function(){if(!cinematicVideo)return;cinematicVideo.muted=!cinematicVideo.muted;setCinematicSoundIcon(cinematicVideo.muted);if(!cinematicVideo.muted){userInteracted=true;cinematicManuallyUnmuted=true}else{cinematicManuallyUnmuted=false}})}}
 const revealElements=document.querySelectorAll('.reveal');
 const revealObserver=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(entry.isIntersecting){entry.target.classList.add('visible');revealObserver.unobserve(entry.target)}})}, {threshold:.1,rootMargin:'0px 0px -50px 0px'});
 revealElements.forEach(function(el){revealObserver.observe(el)});
@@ -195,38 +195,33 @@ if (menuToggle && navLinks.length > 0) {
 
 /* =====================================
    HUR VIDEO PLAYBACK OPTIMIZATION
+   (single source of truth — no conflict
+   with the IntersectionObservers above)
 ===================================== */
-(() => {
-  const videos = [
-    document.getElementById('heroVideo'),
-    document.getElementById('popupVideo')
-  ].filter(Boolean);
+(function () {
+  // 1) Make every video light: metadata-only preload + playsinline
+  ['heroVideo', 'popupVideo', 'cinematicVideo'].forEach(function (id) {
+    var v = document.getElementById(id);
+    if (!v) return;
+    v.setAttribute('playsinline', '');
+    v.setAttribute('webkit-playsinline', '');
+    v.preload = 'metadata';
+  });
 
-  videos.forEach((video) => {
-    video.setAttribute('playsinline', '');
-    video.setAttribute('webkit-playsinline', '');
-    video.setAttribute('preload', 'metadata');
+  // 2) Tab visibility: pause ALL videos when hidden;
+  //    on return, only RESUME the ones that are actually in view
+  //    (uses the _inView flag set by the observers above).
+  var hero = document.getElementById('heroVideo');
+  var cine = document.getElementById('cinematicVideo');
+  var pop = document.getElementById('popupVideo');
 
-    if (video.id === 'heroVideo') {
-      video.muted = true;
-      video.loop = true;
-      video.autoplay = true;
-
-      const startVideo = () => {
-        if (document.visibilityState === 'visible') {
-          video.play().catch(() => {});
-        }
-      };
-
-      video.addEventListener('canplay', startVideo, { once: true });
-
-      document.addEventListener('visibilitychange', () => {
-        if (document.visibilityState === 'visible') {
-          startVideo();
-        } else {
-          video.pause();
-        }
-      });
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState !== 'visible') {
+      [hero, cine, pop].forEach(function (v) { if (v) v.pause(); });
+    } else {
+      if (hero && hero._inView) { var p = hero.play(); if (p) p.catch(function () {}); }
+      if (cine && cine._inView) { var p2 = cine.play(); if (p2) p2.catch(function () {}); }
+      // popup is controlled by openPopup()/closePopup() — never auto-resume here
     }
   });
 })();
