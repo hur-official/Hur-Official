@@ -5,7 +5,7 @@ AREVA:{
 heroImg:'https://cdn.shopify.com/s/files/1/0680/7909/1850/files/2026-10-2113.33.54.jpg?v=1792575373',
 tag:'Collection I',
 title:'AREVA',
-subtitle:'by HUR 🤍',
+subtitle:'by HUR',
 descArmenian:['Հայկական քարի մեջ պահպանված արևի խորհրդանիշը՝','վերաիմաստավորված արծաթի մեջ։'],
 descGold:'Լույս։ Կյանք։ Շարունակություն։',
 descEnglish:['A symbol of the sun, rooted in Armenian stone.','Reimagined in silver.','Ancient form. Modern silver.'],
