@@ -670,21 +670,66 @@ body{font-family:var(--font-body);color:var(--text);background:var(--white);line
    original .top-bar / .nav-bar sticky math)
 ======================================== */
 :root {
-  --top-bar-height: 133px;
+  --top-bar-height: 133px; /* 100px logo + 32px padding + 1px border */
 }
 
 .top-bar {
-  z-index: 1001;
+  z-index: 1001; /* top-bar sits ABOVE nav-bar */
 }
 
 .nav-bar {
+  /* stick directly BELOW the real top-bar height (not the old 65px guess) */
   top: calc(var(--marquee-height) + var(--top-bar-height) - 1px);
   z-index: 1000;
 }
 
+/* Mobile: logo is 70px there → recalc the stack */
 @media (max-width: 768px) {
-  :root { --top-bar-height: 103px; }
+  :root { --top-bar-height: 103px; } /* 70px logo + 32px padding + 1px border */
   .nav-bar {
     top: calc(var(--marquee-height) + var(--top-bar-height));
   }
+}
+
+/* ========================================
+   GLOBAL: STRAIGHT FONTS EVERYWHERE (no italics)
+   Overrides every em/i/italic incl. inline styles
+======================================== */
+em, i, cite, dfn, address,
+.video-overlay-text .popup-title em,
+.faq-header h3 em,
+.hero-banner-content h1 em,
+.cinematic-video-content h2 em,
+.reviews-header h2 em,
+.review-quote,
+.review-highlight .quote-mark,
+.review-highlight .quote-text,
+.collection-modal-subtitle,
+.collection-modal-desc-armenian,
+.collection-desc-armenian {
+  font-style: normal !important;
+}
+
+/* ========================================
+   VIDEO SMOOTHING: fade-in + seamless loop
+======================================== */
+/* Hero: fade in when ready (no ring/poster flash) */
+.hero-banner video {
+  opacity: 0;
+  transition: opacity 1.2s ease;
+}
+.hero-banner video.is-loaded {
+  opacity: 1;
+}
+
+/* Cinematic: fade for seamless loop (no hard cut on logo end) */
+.cinematic-video video {
+  opacity: 0;
+  transition: opacity .8s ease;
+}
+.cinematic-video video.is-loaded {
+  opacity: 1;
+}
+.cinematic-video video.is-fading {
+  opacity: 0;
 }
