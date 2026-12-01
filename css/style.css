@@ -657,3 +657,30 @@ body{font-family:var(--font-body);color:var(--text);background:var(--white);line
   justify-content: flex-end !important;
   align-items: center !important;
 }
+
+/* ========================================
+   FIX: HEADER STACKING — big logo + mega menu together
+   (additive block; later rules win over the
+   original .top-bar / .nav-bar sticky math)
+======================================== */
+:root {
+  --top-bar-height: 133px; /* 100px logo + 32px padding + 1px border */
+}
+
+.top-bar {
+  z-index: 1001; /* top-bar sits ABOVE nav-bar */
+}
+
+.nav-bar {
+  /* stick directly BELOW the real top-bar height (not the old 65px guess) */
+  top: calc(var(--marquee-height) + var(--top-bar-height) - 1px);
+  z-index: 1000;
+}
+
+/* Mobile: logo is 70px there → recalc the stack */
+@media (max-width: 768px) {
+  :root { --top-bar-height: 103px; } /* 70px logo + 32px padding + 1px border */
+  .nav-bar {
+    top: calc(var(--marquee-height) + var(--top-bar-height));
+  }
+}
