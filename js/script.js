@@ -5,54 +5,54 @@ AREVA:{
 heroImg:'https://cdn.shopify.com/s/files/1/0680/7909/1850/files/2026-10-2113.33.54.jpg?v=1792575373',
 tag:'Collection I',
 title:'AREVA',
-subtitle:'by HUR',
+subtitle:'',
 descArmenian:['Հայկական քարի մեջ պահպանված արևի խորհրդանիշը՝','վերաիմաստավորված արծաթի մեջ։'],
 descGold:'Լույս։ Կյանք։ Շարունակություն։',
 descEnglish:['A symbol of the sun, rooted in Armenian stone.','Reimagined in silver.','Ancient form. Modern silver.'],
 pieces:[
-  {img:'https://cdn.shopify.com/s/files/1/0680/7909/1850/files/2026-10-2113.34.30.jpg?v=1792575373', price:'38,000'},
-  {img:'https://cdn.shopify.com/s/files/1/0680/7909/1850/files/2026-10-2113.34.38.jpg?v=1792575373', price:'27,000'},
-  {img:'https://cdn.shopify.com/s/files/1/0680/7909/1850/files/2026-10-2113.34.47.jpg?v=1792575374', price:'18,000'},
-  {img:'https://cdn.shopify.com/s/files/1/0680/7909/1850/files/2026-10-21_13.47.05.jpg?v=1792576050', price:'33,000'}
+  {img:'https://cdn.shopify.com/s/files/1/0680/7909/1850/files/2026-10-2113.34.30.jpg?v=1792575373', price:'38.000'},
+  {img:'https://cdn.shopify.com/s/files/1/0680/7909/1850/files/2026-10-2113.34.38.jpg?v=1792575373', price:'27.000'},
+  {img:'https://cdn.shopify.com/s/files/1/0680/7909/1850/files/2026-10-2113.34.47.jpg?v=1792575374', price:'18.000'},
+  {img:'https://cdn.shopify.com/s/files/1/0680/7909/1850/files/2026-10-21_13.47.05.jpg?v=1792576050', price:'33.000'}
 ]
 },
 RUNE:{
 heroImg:'https://cdn.shopify.com/s/files/1/0680/7909/1850/files/2026-10-2113.54.54.jpg?v=1792576557',
 tag:'Collection II',
 title:'RUNE',
-subtitle:'by HUR',
+subtitle:'',
 descArmenian:[],
 descGold:'',
 descEnglish:['RUNE is a study of contrasts — polished silver, raw texture and a sharp silhouette.','A reminder that strength doesn\'t always need to be loud.','Wear your mark.'],
 pieces:[
-  {img:'https://cdn.shopify.com/s/files/1/0680/7909/1850/files/2026-10-21_13.56.11.jpg?v=1792576618', price:'24,000'},
-  {img:'https://cdn.shopify.com/s/files/1/0680/7909/1850/files/2026-10-21_13.56.01.jpg?v=1792576618', price:'33,000'}
+  {img:'https://cdn.shopify.com/s/files/1/0680/7909/1850/files/2026-10-21_13.56.11.jpg?v=1792576618', price:'24.000'},
+  {img:'https://cdn.shopify.com/s/files/1/0680/7909/1850/files/2026-10-21_13.56.01.jpg?v=1792576618', price:'33.000'}
 ]
 },
 HALO:{
 heroImg:'https://cdn.shopify.com/s/files/1/0680/7909/1850/files/2026-10-2114.04.42.jpg?v=1792577243',
 tag:'Collection III',
 title:'HALO',
-subtitle:'Collection 🤍',
+subtitle:'',
 descArmenian:['Պարզությունը երբեմն ամենահամարձակ ընտրությունն է։','HALO-ն մարմնավորում է լույսի, ձևի և հավասարակշռության ներդաշնակությունը։','Յուրաքանչյուր շրջան հիշեցնում է անվերջ շարժման, ամբողջականության և լուռ ուժի մասին։','Այս գաղափարն է դարձել հավաքածուի հիմքը. շրջանը խորհրդանշում է ներքին լույսը, իսկ արծաթի և սպիտակ քվարցի համադրությունը փոխանցում է այդ մաքրությունն ու պարզությունը։ Այս հավաքածուն ստեղծված է հիշեցնելու, որ իսկական լույսը միշտ գալիս է ներսից։'],
 descGold:'',
 descEnglish:['HALO by HUR'],
 pieces:[
-  {img:'https://cdn.shopify.com/s/files/1/0680/7909/1850/files/2026-10-2114.04.46.jpg?v=1792577243', price:'30,000'},
-  {img:'https://cdn.shopify.com/s/files/1/0680/7909/1850/files/2026-10-2114.04.55.jpg?v=1792577242', price:'55,000'},
-  {img:'https://cdn.shopify.com/s/files/1/0680/7909/1850/files/2026-10-2114.05.15.jpg?v=1792577243', price:'25,000'}
+  {img:'https://cdn.shopify.com/s/files/1/0680/7909/1850/files/2026-10-2114.04.46.jpg?v=1792577243', price:'30.000'},
+  {img:'https://cdn.shopify.com/s/files/1/0680/7909/1850/files/2026-10-2114.04.55.jpg?v=1792577242', price:'55.000'},
+  {img:'https://cdn.shopify.com/s/files/1/0680/7909/1850/files/2026-10-2114.05.15.jpg?v=1792577243', price:'25.000'}
 ]
 },
 GLOW:{
 heroImg:'https://cdn.shopify.com/s/files/1/0680/7909/1850/files/2026-10-2114.10.00.jpg?v=1792577437',
 tag:'Collection IV',
 title:'GLOW Cuff',
-subtitle:'by HUR 🧡️',
+subtitle:'',
 descArmenian:['Առաջին անգամ՝ քար HUR-ի զարդերում։','Քարի մեղմ փայլն ու մուգ, տեքստուրային արծաթը միավորվում են՝ ստեղծելով հակադրություն, որն ունի իր յուրահատուկ բնավորությունը։','Նոր դետալ։ Նոր արտահայտություն։'],
 descGold:'',
 descEnglish:['Our first design featuring a stone.','A subtle glow meets dark, textured silver — creating a contrast of warmth and raw character.','A new expression of HUR.','HUR'],
 pieces:[
-  {img:'https://cdn.shopify.com/s/files/1/0680/7909/1850/files/2026-10-2114.10.09.jpg?v=1792577437', price:'24,000'}
+  {img:'https://cdn.shopify.com/s/files/1/0680/7909/1850/files/2026-10-2114.10.09.jpg?v=1792577437', price:'24.000'}
 ]
 }
 };
@@ -92,18 +92,88 @@ document.addEventListener('click',unlockAudio);
 document.addEventListener('touchstart',unlockAudio);
 document.addEventListener('scroll',unlockAudio);
 document.addEventListener('keydown',unlockAudio);
+
+/* ================= HERO VIDEO =================
+   - fades in when ready (no ring flash)
+   - plays muted instantly
+   - SOUND ON when visible + user has interacted
+   - SOUND OFF + pause when scrolled away
+================================================*/
 const heroVideo=document.getElementById('heroVideo');
 const heroSoundToggle=document.getElementById('heroSoundToggle');
 const heroSoundIcon=document.getElementById('heroSoundIcon');
 let heroManuallyUnmuted=false;
+let heroInView=true;
 function setHeroSoundIcon(isMuted){if(isMuted){heroSoundIcon.innerHTML='<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/>';if(heroSoundToggle)heroSoundToggle.classList.add('muted')}else{heroSoundIcon.innerHTML='<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>';if(heroSoundToggle)heroSoundToggle.classList.remove('muted')}}
-if(heroVideo){heroVideo.muted=true;heroVideo.loop=true;const p=heroVideo.play();if(p!==undefined)p.catch(function(){});const heroObserver=new IntersectionObserver(function(entries){entries.forEach(function(entry){heroVideo._inView=entry.isIntersecting;if(entry.isIntersecting){const p=heroVideo.play();if(p!==undefined){p.then(function(){if(userInteracted&&!heroManuallyUnmuted){heroVideo.muted=false;setHeroSoundIcon(false)}}).catch(function(){})}}else{heroVideo.pause();heroVideo.muted=true;setHeroSoundIcon(true)}})}, {threshold:.4});heroObserver.observe(heroVideo.parentElement);if(heroSoundToggle){heroSoundToggle.addEventListener('click',function(){if(!heroVideo)return;heroVideo.muted=!heroVideo.muted;setHeroSoundIcon(heroVideo.muted);if(!heroVideo.muted){userInteracted=true;heroManuallyUnmuted=true}else{heroManuallyUnmuted=false}})}}
+function applyHeroState(){
+  if(!heroVideo)return;
+  if(heroInView){
+    const p=heroVideo.play();if(p!==undefined)p.catch(function(){});
+    if(userInteracted&&!heroManuallyUnmuted){heroVideo.muted=false;setHeroSoundIcon(false)}
+  }else{
+    heroVideo.pause();heroVideo.muted=true;setHeroSoundIcon(true);
+  }
+}
+if(heroVideo){
+  heroVideo.muted=true;heroVideo.loop=true;
+  heroVideo.addEventListener('canplay',function(){heroVideo.classList.add('is-loaded')},{once:true});
+  const p=heroVideo.play();if(p!==undefined)p.catch(function(){});
+  const heroObserver=new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){heroInView=entry.isIntersecting;applyHeroState()});
+  },{threshold:.4});
+  heroObserver.observe(heroVideo.parentElement);
+  if(heroSoundToggle){heroSoundToggle.addEventListener('click',function(){if(!heroVideo)return;heroVideo.muted=!heroVideo.muted;setHeroSoundIcon(heroVideo.muted);if(!heroVideo.muted){userInteracted=true;heroManuallyUnmuted=true}else{heroManuallyUnmuted=false}})}
+  // when the user first interacts anywhere, hero (if visible) gets sound
+  document.addEventListener('scroll',function once(){userInteracted=true;applyHeroState();document.removeEventListener('scroll',once)},{passive:true});
+}
+
+/* ================= CINEMATIC VIDEO =================
+   - fades in when ready
+   - SEAMLESS LOOP: video ends on black HUR logo →
+     fade out, reset to 0, fade back in (no hard cut/jump)
+   - SOUND ON only when this video is visible
+=====================================================*/
 const cinematicVideo=document.getElementById('cinematicVideo');
 const cinematicSoundToggle=document.getElementById('cinematicSoundToggle');
 const cinematicSoundIcon=document.getElementById('cinematicSoundIcon');
 let cinematicManuallyUnmuted=false;
+let cinematicInView=true;
+let cinematicFading=false;
 function setCinematicSoundIcon(isMuted){if(isMuted){cinematicSoundIcon.innerHTML='<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/>';if(cinematicSoundToggle)cinematicSoundToggle.classList.add('muted')}else{cinematicSoundIcon.innerHTML='<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>';if(cinematicSoundToggle)cinematicSoundToggle.classList.remove('muted')}}
-if(cinematicVideo){cinematicVideo.muted=true;cinematicVideo.loop=true;const p=cinematicVideo.play();if(p!==undefined)p.catch(function(){});const observer=new IntersectionObserver(function(entries){entries.forEach(function(entry){cinematicVideo._inView=entry.isIntersecting;if(entry.isIntersecting){const p=cinematicVideo.play();if(p!==undefined){p.then(function(){if(userInteracted&&!cinematicManuallyUnmuted){cinematicVideo.muted=false;setCinematicSoundIcon(false)}}).catch(function(){})}}else{cinematicVideo.pause();cinematicVideo.muted=true;setCinematicSoundIcon(true)}})}, {threshold:.4});observer.observe(cinematicVideo.parentElement);if(cinematicSoundToggle){cinematicSoundToggle.addEventListener('click',function(){if(!cinematicVideo)return;cinematicVideo.muted=!cinematicVideo.muted;setCinematicSoundIcon(cinematicVideo.muted);if(!cinematicVideo.muted){userInteracted=true;cinematicManuallyUnmuted=true}else{cinematicManuallyUnmuted=false}})}}
+function applyCinematicState(){
+  if(!cinematicVideo)return;
+  if(cinematicInView){
+    const p=cinematicVideo.play();if(p!==undefined)p.catch(function(){});
+    if(userInteracted&&!cinematicManuallyUnmuted){cinematicVideo.muted=false;setCinematicSoundIcon(false)}
+  }else{
+    cinematicVideo.pause();cinematicVideo.muted=true;setCinematicSoundIcon(true);
+  }
+}
+if(cinematicVideo){
+  cinematicVideo.muted=true;
+  cinematicVideo.loop=false; // manual seamless loop instead of hard cut
+  cinematicVideo.addEventListener('canplay',function(){cinematicVideo.classList.add('is-loaded')},{once:true});
+  const p=cinematicVideo.play();if(p!==undefined)p.catch(function(){});
+  // seamless loop: fade out on end → restart → fade in
+  cinematicVideo.addEventListener('ended',function(){
+    if(cinematicFading)return;
+    cinematicFading=true;
+    cinematicVideo.classList.add('is-fading');
+    setTimeout(function(){
+      cinematicVideo.currentTime=0;
+      const pr=cinematicVideo.play();
+      if(pr!==undefined)pr.catch(function(){});
+      cinematicVideo.classList.remove('is-fading');
+      setTimeout(function(){cinematicFading=false},800);
+    },600);
+  });
+  const cinematicObserver=new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){cinematicInView=entry.isIntersecting;applyCinematicState()});
+  },{threshold:.4});
+  cinematicObserver.observe(cinematicVideo.parentElement);
+  if(cinematicSoundToggle){cinematicSoundToggle.addEventListener('click',function(){if(!cinematicVideo)return;cinematicVideo.muted=!cinematicVideo.muted;setCinematicSoundIcon(cinematicVideo.muted);if(!cinematicVideo.muted){userInteracted=true;cinematicManuallyUnmuted=true}else{cinematicManuallyUnmuted=false}})}
+}
+
 const revealElements=document.querySelectorAll('.reveal');
 const revealObserver=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(entry.isIntersecting){entry.target.classList.add('visible');revealObserver.unobserve(entry.target)}})}, {threshold:.1,rootMargin:'0px 0px -50px 0px'});
 revealElements.forEach(function(el){revealObserver.observe(el)});
@@ -122,7 +192,7 @@ function openCollectionModal(collectionName){
   let html='';
   html+='<span class="collection-modal-tag">'+data.tag+'</span>';
   html+='<h2 class="collection-modal-title">'+data.title+'</h2>';
-  html+='<p class="collection-modal-subtitle">'+data.subtitle+'</p>';
+  if(data.subtitle){html+='<p class="collection-modal-subtitle">'+data.subtitle+'</p>';}
   if(data.descArmenian.length>0){data.descArmenian.forEach(function(line){html+='<p class="collection-modal-desc-armenian">'+line+'</p>'})}
   if(data.descGold){html+='<p class="collection-modal-desc" style="margin-top:1rem"><span class="gold-accent">'+data.descGold+'</span></p>'}
   if(data.descEnglish.length>0){html+='<div class="collection-modal-divider"></div>';data.descEnglish.forEach(function(line){html+='<p class="collection-modal-desc">'+line+'</p>'})}
@@ -191,37 +261,4 @@ if (menuToggle && navLinks.length > 0) {
   });
 }
 
-})();
-
-/* =====================================
-   HUR VIDEO PLAYBACK OPTIMIZATION
-   (single source of truth — no conflict
-   with the IntersectionObservers above)
-===================================== */
-(function () {
-  // 1) Make every video light: metadata-only preload + playsinline
-  ['heroVideo', 'popupVideo', 'cinematicVideo'].forEach(function (id) {
-    var v = document.getElementById(id);
-    if (!v) return;
-    v.setAttribute('playsinline', '');
-    v.setAttribute('webkit-playsinline', '');
-    v.preload = 'metadata';
-  });
-
-  // 2) Tab visibility: pause ALL videos when hidden;
-  //    on return, only RESUME the ones that are actually in view
-  //    (uses the _inView flag set by the observers above).
-  var hero = document.getElementById('heroVideo');
-  var cine = document.getElementById('cinematicVideo');
-  var pop = document.getElementById('popupVideo');
-
-  document.addEventListener('visibilitychange', function () {
-    if (document.visibilityState !== 'visible') {
-      [hero, cine, pop].forEach(function (v) { if (v) v.pause(); });
-    } else {
-      if (hero && hero._inView) { var p = hero.play(); if (p) p.catch(function () {}); }
-      if (cine && cine._inView) { var p2 = cine.play(); if (p2) p2.catch(function () {}); }
-      // popup is controlled by openPopup()/closePopup() — never auto-resume here
-    }
-  });
 })();
